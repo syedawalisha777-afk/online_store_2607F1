@@ -1,0 +1,192 @@
+/* ================================
+   UNIVERSAL SELECTOR (*)
+   Applies to EVERY element on the page.
+   Used here to remove default browser margin/padding
+   so our own spacing is consistent everywhere.
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================================
+   ELEMENT (TYPE) SELECTORS
+   Target a specific HTML tag directly by name.
+   Every <body>, <h1>, <p>, etc. on the page gets this style.
+================================ */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FAF3E8;
+    color: #3A2415;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #3A2415;
+    color: #FAF3E8;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #3A2415;
+    border-bottom: 3px solid #D9932E;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 20px;
+    color: #B9761D;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+nav {
+    background-color: #D9932E;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #3A2415;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #3A2415;
+    color: #FAF3E8;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    margin: 15px auto;
+}
+
+/* ================================
+   CLASS SELECTORS (.classname)
+   Reusable styles - can be used on MANY elements
+   across MANY pages. Written with a dot ( . )
+================================ */
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 25px 15px;
+}
+
+.product-card {
+    background-color: #FFFFFF;
+    border: 2px solid #D9932E;
+    border-width: 6px;
+    padding: 15px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: 40px;
+    width: 260px;
+    float: left;
+}
+
+.product-name {
+    color: #3A2415;
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.product-price {
+    color: #B9761D;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.product-desc {
+    color: #5B3A26;
+    font-size: 15px;
+}
+
+.product-img {
+    width: 150px;
+    margin:40px 40px;
+}
+
+.highlight-box {
+    background-color: #F0E4D2;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #D9932E;
+    color: #3A2415;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 18px;
+    border-radius: 5px;
+    border: 2px solid #B9761D;
+    margin-left: 80;
+    
+}
+
+ 
+
+.btn-center {
+    text-align: center;
+}
+
+/* ================================
+   ID SELECTORS (#idname)
+   Targets ONE specific, unique element on the page.
+   Written with a hash ( # ). Each id should only be
+   used once per page.
+================================ */
+#home {
+    text-align: center;
+    padding: 20px 0;
+}
+
+#about {
+    background-color: #F0E4D2;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+#menu {
+    padding: 10px 0;
+}
+
+#contact {
+    background-color: #3A2415;
+    color: #FAF3E8;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+#contact h2,
+#contact h3 {
+    color: #FAF3E8;
+    border-bottom: 2px solid #D9932E;
+}
